@@ -6,10 +6,14 @@
 /* --- HERO DEDICADO --- */
 .carnet-hero {
     padding: 150px 0 90px;
-    background: linear-gradient(135deg, #0d3b66 0%, #0253ac 50%, #019fe5 100%);
+    background: linear-gradient(to right, #0D47A1 0%, #0D47A1 45%, #1278C8 70%, #08A6E1 100%);
     color: #ffffff;
     position: relative;
     overflow: hidden;
+}
+
+.carnet-hero .hero-title {
+    font-size: 2.75rem;
 }
 
 .carnet-hero::before {
@@ -22,6 +26,19 @@
     background: radial-gradient(circle, rgba(23, 213, 151, 0.25) 0%, rgba(255, 255, 255, 0) 70%);
     border-radius: 50%;
     pointer-events: none;
+}
+
+.hero-carnet-glow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 340px;
+    height: 340px;
+    transform: translate(-50%, -50%);
+    background: radial-gradient(circle, rgba(23, 213, 151, 0.35) 0%, rgba(23, 213, 151, 0) 70%);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 0;
 }
 
 .carnet-hero::after {
@@ -179,6 +196,35 @@
     border-color: rgba(2, 83, 172, 0.2);
 }
 
+.pillar-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: var(--pillar-accent, #0253ac);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.35s ease;
+}
+
+.pillar-card:hover::before {
+    transform: scaleX(1);
+}
+
+.pillar-index {
+    position: absolute;
+    top: 8px;
+    right: 18px;
+    font-size: 2.75rem;
+    font-weight: 800;
+    color: rgba(2, 83, 172, 0.06);
+    line-height: 1;
+    z-index: 0;
+    pointer-events: none;
+}
+
 .pillar-icon-box {
     width: 60px;
     height: 60px;
@@ -188,6 +234,13 @@
     justify-content: center;
     font-size: 1.75rem;
     margin-bottom: 22px;
+    position: relative;
+    z-index: 1;
+    transition: transform 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.pillar-card:hover .pillar-icon-box {
+    transform: scale(1.1) rotate(-4deg);
 }
 
 .pillar-title {
@@ -195,6 +248,8 @@
     font-weight: 700;
     color: #1a1a2e;
     margin-bottom: 12px;
+    position: relative;
+    z-index: 1;
 }
 
 .pillar-desc {
@@ -202,6 +257,106 @@
     color: #6c757d;
     line-height: 1.6;
     margin-bottom: 0;
+    position: relative;
+    z-index: 1;
+}
+
+/* --- SECCIÓN ¿CÓMO LO HACEMOS? (TIMELINE) --- */
+.timeline-process-container {
+    position: relative;
+    padding: 30px 0 10px;
+}
+
+.timeline-line-connector {
+    position: absolute;
+    top: 62px;
+    left: 12.5%;
+    right: 12.5%;
+    height: 3px;
+    background: linear-gradient(90deg, #0253ac 0%, #019fe5 50%, #17d597 100%);
+    border-radius: 3px;
+    z-index: 1;
+}
+
+/* Los hijos [data-aos] reciben transform (incluso en reposo), lo que crea su
+   propio contexto de apilamiento y "atrapa" el z-index del nodo por dentro.
+   Se eleva el z-index de la fila para que todo el bloque quede sobre la línea. */
+.timeline-process-container .row {
+    position: relative;
+    z-index: 2;
+}
+
+.timeline-step-node {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+
+.timeline-step-node:hover {
+    transform: translateY(-6px);
+}
+
+.timeline-icon-box {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #0253ac;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    margin: 0 auto 18px;
+    box-shadow: 0 6px 18px rgba(2, 83, 172, 0.18);
+    border: 3px solid #e8f0fe;
+    position: relative;
+    flex-shrink: 0;
+    transition: all 0.3s ease;
+}
+
+.timeline-step-node:hover .timeline-icon-box {
+    background: #0253ac;
+    color: #ffffff;
+    border-color: #0253ac;
+}
+
+.timeline-step-num {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #17d597;
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.timeline-step-card {
+    background: #ffffff;
+    border: 1px solid rgba(2, 83, 172, 0.08);
+    border-radius: 16px;
+    padding: 20px 18px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+    flex-grow: 1;
+    width: 100%;
+    transition: all 0.3s ease;
+}
+
+.timeline-step-node:hover .timeline-step-card {
+    box-shadow: 0 14px 30px rgba(2, 83, 172, 0.12);
+    border-color: rgba(2, 83, 172, 0.18);
 }
 
 /* --- SECCIÓN PLANES Y PRECIOS --- */
@@ -210,65 +365,125 @@
     padding: 90px 0;
 }
 
-.plan-card-v3 {
+.plan-card-mockup {
     background: #ffffff;
-    border-radius: 22px;
-    padding: 32px 26px;
+    border-radius: 20px;
+    padding: 30px 24px;
     height: 100%;
     display: flex;
     flex-direction: column;
-    border: 1px solid rgba(2, 83, 172, 0.12);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
-    transition: all 0.35s cubic-bezier(0.165, 0.84, 0.44, 1);
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+    transition: all 0.35s ease;
     position: relative;
-    overflow: visible;
+    overflow: hidden;
 }
 
-.plan-card-v3:hover {
+.plan-card-mockup:hover {
     transform: translateY(-8px);
-    box-shadow: 0 20px 45px rgba(2, 83, 172, 0.14);
-    border-color: rgba(2, 83, 172, 0.3);
+    box-shadow: 0 20px 40px rgba(2, 83, 172, 0.12);
+    border-color: #0253ac;
 }
 
-.plan-card-v3.featured-card {
-    border: 2px solid #10b981;
-    box-shadow: 0 15px 40px rgba(16, 185, 129, 0.18);
-    background: linear-gradient(180deg, #ffffff 0%, #f4fbf7 100%);
+.plan-card-mockup.featured {
+    border: 2px solid #0253ac;
+    box-shadow: 0 16px 42px rgba(2, 83, 172, 0.18);
+    background: #ffffff;
 }
 
-.plan-card-v3.featured-card:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 25px 50px rgba(16, 185, 129, 0.28);
-}
-
-.popular-floating-badge {
+.plan-card-mockup::before {
+    content: '';
     position: absolute;
-    top: -16px;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 6px;
+    background: #cbd5e1;
+}
+
+.plan-card-mockup.tier-basic::before {
+    background: linear-gradient(90deg, #0253ac, #019fe5);
+}
+
+.plan-card-mockup.tier-recommended::before {
+    background: linear-gradient(90deg, #0253ac, #17d597);
+}
+
+.plan-card-mockup.tier-advanced::before {
+    background: linear-gradient(90deg, #1a1a2e, #334155);
+}
+
+@media (min-width: 992px) {
+    .plan-card-mockup.featured {
+        transform: scale(1.04);
+        z-index: 2;
+    }
+
+    .plan-card-mockup.featured:hover {
+        transform: scale(1.04) translateY(-8px);
+    }
+}
+
+.popular-badge-blue {
+    position: absolute;
+    top: -15px;
     left: 50%;
     transform: translateX(-50%);
-    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    background: linear-gradient(90deg, #0253ac, #019fe5);
     color: #ffffff;
     font-size: 0.75rem;
     font-weight: 800;
     text-transform: uppercase;
     padding: 6px 18px;
     border-radius: 50px;
-    box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4);
+    box-shadow: 0 6px 16px rgba(2, 83, 172, 0.4);
     letter-spacing: 0.8px;
     z-index: 10;
     white-space: nowrap;
+    transition: transform 0.35s ease;
 }
 
-.plan-accent-bar {
-    height: 4px;
-    width: 50px;
-    border-radius: 2px;
-    margin-bottom: 20px;
+.plan-featured-col:hover .popular-badge-blue {
+    transform: translateX(-50%) translateY(-8px);
 }
 
-.plan-accent-bar.blue { background: linear-gradient(90deg, #0253ac, #019fe5); }
-.plan-accent-bar.green { background: linear-gradient(90deg, #10b981, #34d399); }
-.plan-accent-bar.red { background: linear-gradient(90deg, #dc2626, #f87171); }
+.plan-badge-pill {
+    background: #e8f0fe;
+    color: #0253ac;
+    font-weight: 700;
+    font-size: 0.75rem;
+    padding: 4px 14px;
+    border-radius: 50px;
+    display: inline-block;
+    letter-spacing: 0.5px;
+}
+
+.plan-icon-circle {
+    width: 54px;
+    height: 54px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    flex-shrink: 0;
+}
+
+.plan-icon-circle.tier-basic {
+    background: #e8f0fe;
+    color: #0253ac;
+}
+
+.plan-icon-circle.tier-recommended {
+    background: linear-gradient(135deg, #0253ac, #17d597);
+    color: #ffffff;
+    box-shadow: 0 8px 20px rgba(2, 83, 172, 0.3);
+}
+
+.plan-icon-circle.tier-advanced {
+    background: linear-gradient(135deg, #1a1a2e, #334155);
+    color: #ffffff;
+}
 
 .pricing-badge {
     display: inline-block;
@@ -733,6 +948,69 @@
 
 .lanyard-strip-container:hover .lanyard-zoom-overlay {
     opacity: 1;
+}
+
+/* --- CTA FINAL --- */
+.cta-final-card {
+    background: linear-gradient(135deg, #0d3b66 0%, #0253ac 55%, #019fe5 100%);
+    border-radius: 28px;
+    padding: 3rem;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(2, 83, 172, 0.28);
+}
+
+.cta-final-card::before {
+    content: '';
+    position: absolute;
+    top: -60%;
+    left: -10%;
+    width: 360px;
+    height: 360px;
+    background: radial-gradient(circle, rgba(23, 213, 151, 0.25) 0%, rgba(23, 213, 151, 0) 70%);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.cta-final-card::after {
+    content: '';
+    position: absolute;
+    bottom: -70%;
+    right: -5%;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.15) 0%, rgba(255, 255, 255, 0) 70%);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.cta-final-photo {
+    border: 4px solid rgba(255, 255, 255, 0.9);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.cta-final-phone {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    opacity: 0.9;
+    transition: opacity 0.2s ease;
+}
+
+.cta-final-phone:hover {
+    opacity: 1;
+    color: #ffffff;
+}
+
+@media (max-width: 767px) {
+    .cta-final-card {
+        padding: 2.25rem 1.5rem;
+        border-radius: 24px;
+    }
 }
 
 /* --- PASOS DE IMPLEMENTACIÓN --- */
