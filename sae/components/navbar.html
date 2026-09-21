@@ -10,41 +10,7 @@
         <div class="collapse navbar-collapse" id="navbarNav">
             <ul class="navbar-nav ms-auto align-items-lg-center">
 
-                <!-- Inicio -->
-                <li class="nav-item">
-                    <a class="nav-link" href="/index.html#home">Inicio</a>
-                </li>
-
-                <!-- Nosotros (mega-dropdown) -->
-                <li class="nav-item has-megamenu">
-                    <a class="nav-link nav-link--dropdown" href="/index.html#stats">
-                        Nosotros <i class="bi bi-chevron-down nav-chevron"></i>
-                    </a>
-                    <div class="megamenu">
-                        <div class="megamenu__inner">
-                            <a href="/sae/identidad-corporativa.html" class="megamenu__item">
-                                <div class="megamenu__icon-box megamenu__icon-box--blue">
-                                    <i class="bi bi-building"></i>
-                                </div>
-                                <div class="megamenu__text">
-                                    <span class="megamenu__title">Identidad Corporativa</span>
-                                    <span class="megamenu__sub">Misión, visión e historia de la empresa</span>
-                                </div>
-                            </a>
-                            <a href="/sae/equipo.html" class="megamenu__item">
-                                <div class="megamenu__icon-box megamenu__icon-box--teal">
-                                    <i class="bi bi-people-fill"></i>
-                                </div>
-                                <div class="megamenu__text">
-                                    <span class="megamenu__title">Nuestro Equipo</span>
-                                    <span class="megamenu__sub">Conoce a las personas de SAE</span>
-                                </div>
-                            </a>
-                        </div>
-                    </div>
-                </li>
-
-                <!-- Soluciones (mega-dropdown) -->
+                <!-- 1. Soluciones (mega-dropdown) -->
                 <li class="nav-item has-megamenu">
                     <a class="nav-link nav-link--dropdown" href="/index.html#services">
                         Soluciones <i class="bi bi-chevron-down nav-chevron"></i>
@@ -209,24 +175,46 @@
                     </div>
                 </li>
 
-                <!-- Blog -->
+                <!-- 2. Nosotros (mega-dropdown) -->
+                <li class="nav-item has-megamenu">
+                    <a class="nav-link nav-link--dropdown" href="/index.html#stats">
+                        Nosotros <i class="bi bi-chevron-down nav-chevron"></i>
+                    </a>
+                    <div class="megamenu">
+                        <div class="megamenu__inner">
+                            <a href="/sae/identidad-corporativa.html" class="megamenu__item">
+                                <div class="megamenu__icon-box megamenu__icon-box--blue">
+                                    <i class="bi bi-building"></i>
+                                </div>
+                                <div class="megamenu__text">
+                                    <span class="megamenu__title">Identidad Corporativa</span>
+                                    <span class="megamenu__sub">Misión, visión e historia de la empresa</span>
+                                </div>
+                            </a>
+                            <a href="/sae/equipo.html" class="megamenu__item">
+                                <div class="megamenu__icon-box megamenu__icon-box--teal">
+                                    <i class="bi bi-people-fill"></i>
+                                </div>
+                                <div class="megamenu__text">
+                                    <span class="megamenu__title">Nuestro Equipo</span>
+                                    <span class="megamenu__sub">Conoce a las personas de SAE</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </li>
+
+                <!-- 3. Blog -->
                 <li class="nav-item">
                     <a class="nav-link" href="/sae/blog.html">Blog</a>
                 </li>
 
-                <!-- Contacto -->
+                <!-- 4. Contacto -->
                 <li class="nav-item">
                     <a class="nav-link" href="/sae/contacto.html">Contacto</a>
                 </li>
 
-                <!-- Centro de Ayuda -->
-                <li class="nav-item">
-                    <a class="nav-link" href="https://ayuda.asistescolar.com/sae" target="_blank">
-                        Centro de Ayuda
-                    </a>
-                </li>
-
-                <!-- Comunidad SAE dropdown -->
+                <!-- 5. Comunidad SAE dropdown -->
                 <li class="nav-item has-megamenu ms-lg-2">
                     <a class="btn btn-primary btn-comunidad" href="#" id="comunidadBtn">
                         Comunidad SAE <i class="bi bi-chevron-down nav-chevron nav-chevron--white"></i>
@@ -247,13 +235,38 @@
                                 </div>
                                 <i class="bi bi-arrow-right megamenu__arrow"></i>
                             </a>
+                            <a href="https://asistescolar.com/cae/administrador/login.php" target="_blank"
+                                class="megamenu__item megamenu__item--comunidad">
+                                <div class="megamenu__icon-box megamenu__icon-box--orange">
+                                    <i class="bi bi-sliders"></i>
+                                </div>
+                                <div class="megamenu__text">
+                                    <span class="megamenu__title">SAE Gerencial</span>
+                                    <span class="megamenu__sub">Acceso gerencial</span>
+                                </div>
+                                <i class="bi bi-arrow-right megamenu__arrow"></i>
+                            </a>
+
+                            <hr class="my-2" style="border-color: #e0e0e0; opacity: 0.6;">
+
+                            <a href="https://asistescolar.com/cae/plantel/login.php" target="_blank"
+                                class="megamenu__item megamenu__item--comunidad">
+                                <div class="megamenu__icon-box megamenu__icon-box--blue">
+                                    <i class="bi bi-globe"></i>
+                                </div>
+                                <div class="megamenu__text">
+                                    <span class="megamenu__title">SAE Web Institución</span>
+                                    <span class="megamenu__sub">Plataforma web</span>
+                                </div>
+                                <i class="bi bi-arrow-right megamenu__arrow"></i>
+                            </a>
                             <a href="https://asistescolar.com/cae/personal/login.php" target="_blank"
                                 class="megamenu__item megamenu__item--comunidad">
                                 <div class="megamenu__icon-box megamenu__icon-box--teal">
                                     <i class="bi bi-person-workspace"></i>
                                 </div>
                                 <div class="megamenu__text">
-                                    <span class="megamenu__title">Profesor</span>
+                                    <span class="megamenu__title">SAE Web Profesor</span>
                                     <span class="megamenu__sub">Gestión académica</span>
                                 </div>
                                 <i class="bi bi-arrow-right megamenu__arrow"></i>
@@ -264,7 +277,7 @@
                                     <i class="bi bi-people-fill"></i>
                                 </div>
                                 <div class="megamenu__text">
-                                    <span class="megamenu__title">Representante</span>
+                                    <span class="megamenu__title">SAE Web Representante</span>
                                     <span class="megamenu__sub">Seguimiento estudiantil</span>
                                 </div>
                                 <i class="bi bi-arrow-right megamenu__arrow"></i>
@@ -275,7 +288,7 @@
                                     <i class="bi bi-mortarboard-fill"></i>
                                 </div>
                                 <div class="megamenu__text">
-                                    <span class="megamenu__title">Estudiante</span>
+                                    <span class="megamenu__title">SAE Web Estudiante</span>
                                     <span class="megamenu__sub">Portal estudiantil</span>
                                 </div>
                                 <i class="bi bi-arrow-right megamenu__arrow"></i>
