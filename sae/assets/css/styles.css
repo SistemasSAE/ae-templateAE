@@ -3069,6 +3069,21 @@ h6 {
         justify-content: flex-start;
         text-align: left;
     }
+
+    #stats.map-section--light .map-layout {
+        height: auto;
+    }
+
+    #stats.map-section--light .map-info-panel {
+        flex-basis: auto;
+        padding: 28px 24px;
+    }
+
+    #stats.map-section--light .map-svg-panel {
+        flex: none;
+        min-height: 280px;
+        padding: 16px;
+    }
 }
 
 @media (max-width: 768px) {
