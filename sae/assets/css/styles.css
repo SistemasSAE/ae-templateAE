@@ -6271,3 +6271,141 @@ a.finder-card:hover .finder-card__more i {
 .hero-top-bar .arrow-circle {
     flex-shrink: 0;
 }
+
+/* Preloader v2: entrada del logo + barra de carga de marca */
+#preloader {
+    background: radial-gradient(circle at 50% 42%, #ffffff 0%, #f1f7fd 60%, #e3effa 100%);
+    transition: opacity 0.6s ease, visibility 0.6s ease;
+}
+
+.preloader-logo {
+    width: 170px;
+    margin-bottom: 2rem;
+    opacity: 0;
+    animation: preLogoIn 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) 0.1s forwards,
+        preLogoFloat 2.6s ease-in-out 0.9s infinite;
+}
+
+.preloader-spinner {
+    position: relative;
+    width: 150px;
+    height: 4px;
+    border: 0;
+    border-radius: 4px;
+    background: rgba(2, 83, 172, 0.12);
+    overflow: hidden;
+    animation: none;
+}
+
+.preloader-spinner::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 45%;
+    border-radius: 4px;
+    background: linear-gradient(90deg, #0253ac, #009fe3, #03e0c9);
+    animation: preBar 1.3s ease-in-out infinite;
+}
+
+#preloader.fade-out .preloader-logo {
+    animation: preLogoOut 0.6s ease forwards;
+}
+
+@keyframes preLogoIn {
+    from { opacity: 0; transform: translateY(14px) scale(0.92); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes preLogoFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+}
+
+@keyframes preLogoOut {
+    from { opacity: 1; transform: scale(1); }
+    to { opacity: 0; transform: scale(1.08); }
+}
+
+@keyframes preBar {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(230%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .preloader-logo { animation: preLogoIn 0.3s ease forwards; }
+    .preloader-spinner::after { animation: none; width: 100%; }
+}
+
+/* Preloader v3: logo grande con animación propia */
+.preloader-logo {
+    width: clamp(260px, 34vw, 420px);
+    margin-bottom: 2.5rem;
+    clip-path: inset(0 100% 0 0);
+    -webkit-mask-image: linear-gradient(105deg, rgba(0, 0, 0, .5) 40%, #000 50%, rgba(0, 0, 0, .5) 60%);
+    mask-image: linear-gradient(105deg, rgba(0, 0, 0, .5) 40%, #000 50%, rgba(0, 0, 0, .5) 60%);
+    -webkit-mask-size: 300% 100%;
+    mask-size: 300% 100%;
+    animation: preLogoWipe 0.9s cubic-bezier(0.65, 0, 0.2, 1) 0.1s forwards,
+        preLogoFloat 2.6s ease-in-out 1s infinite,
+        preLogoShine 2.2s ease-in-out 1s infinite;
+}
+
+.preloader-spinner {
+    width: clamp(180px, 22vw, 260px);
+}
+
+@keyframes preLogoWipe {
+    from { opacity: 1; clip-path: inset(0 100% 0 0); transform: scale(0.94); }
+    to { opacity: 1; clip-path: inset(0 0 0 0); transform: scale(1); }
+}
+
+@keyframes preLogoShine {
+    from { -webkit-mask-position: 100% 0; mask-position: 100% 0; }
+    to { -webkit-mask-position: 0% 0; mask-position: 0% 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .preloader-logo {
+        clip-path: none;
+        -webkit-mask-image: none;
+        mask-image: none;
+        opacity: 1;
+        animation: none;
+    }
+}
+
+.preloader-logo {
+    -webkit-mask-image: linear-gradient(105deg, #000 0%, #000 40%, rgba(0, 0, 0, .55) 50%, #000 60%, #000 100%);
+    mask-image: linear-gradient(105deg, #000 0%, #000 40%, rgba(0, 0, 0, .55) 50%, #000 60%, #000 100%);
+}
+
+/* Presencia nacional: versión más compacta */
+@media (min-width: 992px) {
+    #stats.map-section--stage {
+        padding: 80px 0 60px;
+        clip-path: polygon(0 36px, 100% 0, 100% 100%, 0 100%);
+    }
+
+    #stats.map-section--stage .stage-grid {
+        gap: 2.25rem;
+    }
+
+    #stats.map-section--stage .stage-stats {
+        margin-bottom: 1.5rem;
+    }
+
+    #stats.map-section--stage .map-info-panel {
+        padding: 1.25rem 1.5rem;
+    }
+
+    #stats.map-section--stage .stage-map {
+        width: 86%;
+        margin-left: auto;
+    }
+
+    #stats.map-section--stage .stage-presence {
+        margin-top: 0.75rem;
+    }
+}
