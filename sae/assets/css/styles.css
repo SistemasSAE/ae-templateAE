@@ -6247,3 +6247,27 @@ a.finder-card:hover .finder-card__more i {
 #testimonials.testimonials-section {
     padding-top: 2.5rem;
 }
+
+/* Barra verde informativa: alineación */
+.hero-top-bar p {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: .3rem .9rem;
+    line-height: 1.4;
+}
+
+.hero-top-bar a {
+    text-decoration: none !important;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.hero-top-bar a:hover {
+    text-decoration: underline !important;
+}
+
+.hero-top-bar .arrow-circle {
+    flex-shrink: 0;
+}
