@@ -310,3 +310,85 @@
         font-size: 0.88rem;
     }
 }
+
+/* ========================================
+   STATS STRIP + COMPARACIÓN (estructura de SAE Compras)
+   ======================================== */
+.stats-strip {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    padding: 2rem 1.5rem;
+    margin-top: -55px;
+    position: relative;
+    z-index: 3;
+}
+
+.stats-strip-number {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--primary-color);
+    margin-bottom: 0.25rem;
+}
+
+.stats-strip-label {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+.comparison-section {
+    background: #f8f9fa;
+}
+
+.compare-table {
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.compare-table thead th {
+    background: var(--primary-color);
+    color: white;
+    font-weight: 700;
+    padding: 1.1rem 1.5rem;
+    border: none;
+}
+
+.compare-table tbody td {
+    padding: 1.1rem 1.5rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    font-size: 0.95rem;
+}
+
+.compare-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+td.compare-highlight {
+    color: var(--primary-color);
+    font-weight: 600;
+    background: rgba(2, 83, 172, 0.04);
+}
+
+@media (max-width: 767.98px) {
+    .stats-strip {
+        margin-top: -35px;
+        padding: 1.5rem 1rem;
+        border-radius: 16px;
+    }
+
+    .stats-strip-number {
+        font-size: 1.6rem;
+    }
+
+    .stats-strip-label {
+        font-size: 0.78rem;
+    }
+
+    .compare-table thead th,
+    .compare-table tbody td {
+        padding: 0.85rem 1rem;
+        font-size: 0.85rem;
+    }
+}

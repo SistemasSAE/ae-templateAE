@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="SAE Nómina-AVEC: con los archivos Excel de SistAVEC, el sistema arma la nómina, los recibos y las planillas en línea, sin rehacer cálculos a mano.">
+    <title>SAE Nómina-AVEC | AsistEscolar</title>
+    <link rel="icon" type="image/png" href="assets/img/favicon-ae.png">
+
+    <!-- Google Fonts - Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/sae-nomina.css">
+
+    <!-- AOS (Animate on Scroll) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body class="loading">
+    <!-- Preloader -->
+    <div id="preloader">
+        <img src="assets/img/logo-asistescolar.png" alt="AsistEscolar" class="preloader-logo">
+        <div class="preloader-spinner"></div>
+    </div>
+
+    <!-- Navbar -->
+    <!-- Navbar Placeholder -->
+    <div id="navbar-placeholder"></div>
+
+    <div class="main-content-wrapper">
+
+        <!-- Product Hero -->
+        <header class="product-hero">
+            <div class="container">
+                <nav aria-label="breadcrumb" class="mb-4">
+                    <ol class="breadcrumb mb-0">
+                        <li class="breadcrumb-item"><a href="../index.html"
+                                class="text-decoration-none opacity-75">Inicio</a>
+                        </li>
+                        <li class="breadcrumb-item"><a href="sae-nomina.html" class="text-decoration-none opacity-75">SAE Nómina</a></li>
+                        <li class="breadcrumb-item active text-primary fw-medium" aria-current="page">Nómina-AVEC
+                        </li>
+                    </ol>
+                </nav>
+                <div class="row align-items-center">
+                    <div class="col-lg-7">
+                        <div class="feature-icon-large">
+                            <i class="bi bi-person-badge"></i>
+                        </div>
+                        <h1 class="display-4 fw-bold mb-3" style="color: var(--dark-color);">SAE Nómina-AVEC</h1>
+                        <p class="h5 fw-normal mb-4 lh-base text-muted">
+                            Con los archivos Excel de SistAVEC, el sistema arma tu nómina, los recibos y las planillas en línea, sin tener que rehacer cálculos a mano.
+                        </p>
+                        <p class="lead mb-0 fw-semibold" style="color: var(--green-dark);">
+                            De los archivos de SistAVEC a recibos y planillas listos, en un solo lugar.
+                        </p>
+                    </div>
+                    <div class="col-lg-5 d-none d-lg-block">
+                        <div class="product-mockup-wrapper" style="position: relative; z-index: 2;">
+                            <img src="assets/img/saenomina-laptop.png" alt="SAE Nómina-AVEC" class="img-fluid"
+                                style="filter: drop-shadow(0 15px 30px rgba(186, 129, 229, 0.15)); max-width: 110%;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Stats Strip -->
+        <div class="container">
+            <div class="stats-strip" data-aos="fade-up">
+                <div class="row g-4 text-center">
+                    <div class="col-6 col-md-3">
+                        <h3 class="stats-strip-number">3</h3>
+                        <p class="stats-strip-label mb-0">Roles Procesados con un Clic</p>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <h3 class="stats-strip-number">3</h3>
+                        <p class="stats-strip-label mb-0">Modelos de Recibo en PDF</p>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <h3 class="stats-strip-number">120</h3>
+                        <p class="stats-strip-label mb-0">Días de Aguinaldo con Cálculo Proporcional</p>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <h3 class="stats-strip-number">100%</h3>
+                        <p class="stats-strip-label mb-0">En Línea</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Interface Highlight Section -->
+        <section class="laptop-feature-section py-5 overflow-hidden">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6 d-flex justify-content-center" data-aos="fade-right">
+                        <img src="assets/img/saenomina-laptop.png" alt="Sistema SAE Nómina"
+                            class="img-fluid product-laptop-img">
+                    </div>
+                    <div class="col-lg-6" data-aos="fade-left">
+                        <div class="ps-lg-4">
+                            <h2 class="display-6 fw-bold mb-4" style="color: var(--dark-color);">Tu Nómina Lista en Minutos</h2>
+                            <p class="lead text-muted mb-4">
+                                Importas docentes, administrativos y obreros, procesas los tres roles con un clic y envías los recibos por correo.
+                            </p>
+                                                                                    <div class="d-flex align-items-center gap-3 mb-3">
+                                <div class="icon-circle bg-success-subtle text-success">
+                                    <i class="bi bi-cloud-arrow-down"></i>
+                                </div>
+                                <div>
+                                    <h5 class="fw-bold mb-1">Carga inteligente</h5>
+                                    <p class="small text-muted mb-0">Importa los tres roles en un paso y excluye automáticamente los cargos vacantes.</p>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center gap-3 mb-3">
+                                <div class="icon-circle bg-primary-subtle text-primary">
+                                    <i class="bi bi-calculator"></i>
+                                </div>
+                                <div>
+                                    <h5 class="fw-bold mb-1">Cálculo automático</h5>
+                                    <p class="small text-muted mb-0">Mensual o quincenal, con tasa BCV por período y días trabajados prorrateados.</p>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="icon-circle bg-info-subtle text-info">
+                                    <i class="bi bi-envelope-paper"></i>
+                                </div>
+                                <div>
+                                    <h5 class="fw-bold mb-1">Recibos y envío por correo</h5>
+                                    <p class="small text-muted mb-0">Recibos en PDF con 3 modelos y envío masivo a todo tu personal.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detailed Potentials Section -->
+        <section class="potentials-section py-5 bg-light">
+            <div class="container container-custom">
+                <div class="text-center mb-5" data-aos="fade-up">
+                    <span class="badge bg-primary-subtle text-primary px-3 py-2 rounded-pill mb-3">Potencial del
+                        Sistema</span>
+                    <h2 class="display-5 fw-bold" style="color: var(--dark-color);">Nómina-AVEC de Principio a Fin</h2>
+                    <p class="lead text-muted mx-auto" style="max-width: 800px;">
+                        Desde la carga de los archivos de SistAVEC hasta los recibos y planillas del mes.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Card 1: Carga inteligente -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                        <div class="info-card h-100 p-4 border-0 shadow-sm rounded-4 bg-white">
+                            <div class="icon-circle bg-brand-green text-white mb-4 shadow-sm">
+                                <i class="bi bi-cloud-arrow-down"></i>
+                            </div>
+                            <h4 class="fw-bold mb-3">Carga inteligente</h4>
+                            <ul class="list-unstyled check-list-v2">
+                                <li>Cargas docentes, administrativos y obreros en un solo paso.</li>
+                                <li>Excluye automáticamente los cargos vacantes.</li>
+                                <li>Gestiona sin errores al personal con doble cargo.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Cálculo automático y flexible -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                        <div class="info-card h-100 p-4 border-0 shadow-sm rounded-4 bg-white">
+                            <div class="icon-circle bg-brand-primary text-white mb-4 shadow-sm">
+                                <i class="bi bi-calculator"></i>
+                            </div>
+                            <h4 class="fw-bold mb-3">Cálculo automático y flexible</h4>
+                            <ul class="list-unstyled check-list-v2">
+                                <li>Procesa los 3 roles con un clic, en modalidad mensual o quincenal.</li>
+                                <li>Tasa BCV por período y días trabajados prorrateados.</li>
+                                <li>Cálculo de primas, SSO, SPF y FAOV.</li>
+                                <li>Aguinaldos (120 días): cálculo proporcional según meses laborados, con retenciones de FAOV e INCES.</li>
+                                <li>Prestaciones sociales y fideicomiso con aporte trimestral automático.</li>
+                                <li>Ajustes recurrentes mensuales y edición manual cuando la requieras.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Bono de Alimentación -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                        <div class="info-card h-100 p-4 border-0 shadow-sm rounded-4 bg-white">
+                            <div class="icon-circle bg-brand-orange text-white mb-4 shadow-sm">
+                                <i class="bi bi-basket"></i>
+                            </div>
+                            <h4 class="fw-bold mb-3">Bono de Alimentación</h4>
+                            <ul class="list-unstyled check-list-v2">
+                                <li>Calculado a tasa BCV.</li>
+                                <li>Se aplica una sola vez por trabajador, incluso si tiene dos cargos.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Recibos, planillas y reportes -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                        <div class="info-card h-100 p-4 border-0 shadow-sm rounded-4 bg-white">
+                            <div class="icon-circle bg-brand-secondary text-white mb-4 shadow-sm">
+                                <i class="bi bi-file-earmark-spreadsheet"></i>
+                            </div>
+                            <h4 class="fw-bold mb-3">Recibos, planillas y reportes</h4>
+                            <ul class="list-unstyled check-list-v2">
+                                <li>Recibos en PDF con 3 modelos a elegir.</li>
+                                <li>Excel consolidado con todas las planillas del mes y desglose por quincena.</li>
+                                <li>Historial de pagos por trabajador.</li>
+                                <li>Emisión del comprobante A.R.C.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Card 5: Envío masivo por correo -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+                        <div class="info-card h-100 p-4 border-0 shadow-sm rounded-4 bg-white">
+                            <div class="icon-circle bg-brand-purple text-white mb-4 shadow-sm">
+                                <i class="bi bi-envelope-paper"></i>
+                            </div>
+                            <h4 class="fw-bold mb-3">Envío masivo por correo</h4>
+                            <ul class="list-unstyled check-list-v2">
+                                <li>Envía los recibos en PDF a todo tu personal directamente desde el sistema.</li>
+                                <li>Envía también avisos al personal.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Card 6: Control y seguridad -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+                        <div class="info-card h-100 p-4 border-0 shadow-sm rounded-4 bg-white">
+                            <div class="icon-circle bg-brand-muted text-white mb-4 shadow-sm">
+                                <i class="bi bi-shield-lock"></i>
+                            </div>
+                            <h4 class="fw-bold mb-3">Control y seguridad</h4>
+                            <ul class="list-unstyled check-list-v2">
+                                <li>Usuarios con permisos por área.</li>
+                                <li>Bitácora de auditoría.</li>
+                                <li>Tablero "Proceso del mes" que guía cada paso, sin olvidos.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comparison Section -->
+        <section class="comparison-section py-5">
+            <div class="container container-custom">
+                <div class="text-center mb-5" data-aos="fade-up">
+                    <h2 class="display-6 fw-bold" style="color: var(--dark-color);">¿Por qué armar la nómina con SAE Nómina-AVEC?</h2>
+                </div>
+                <div class="table-responsive" data-aos="fade-up" data-aos-delay="100">
+                    <table class="table compare-table align-middle bg-white mb-0">
+                        <thead>
+                            <tr>
+                                <th>Proceso Operativo</th>
+                                <th>Gestión Tradicional / Manual</th>
+                                <th>Con SAE</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="fw-semibold">Carga de datos</td>
+                                <td class="text-muted">Rehacer los cálculos a mano.</td>
+                                <td class="compare-highlight">Importa los archivos Excel de SistAVEC en un solo paso.</td>
+                            </tr>
+                            <tr>
+                                <td class="fw-semibold">Personal con doble cargo</td>
+                                <td class="text-muted">Riesgo de duplicar conceptos.</td>
+                                <td class="compare-highlight">Gestión sin errores; el bono de alimentación se aplica una sola vez.</td>
+                            </tr>
+                            <tr>
+                                <td class="fw-semibold">Aguinaldos y prestaciones</td>
+                                <td class="text-muted">Cálculo manual proporcional a los meses laborados.</td>
+                                <td class="compare-highlight">Aguinaldo proporcional y fideicomiso con aporte trimestral automático.</td>
+                            </tr>
+                            <tr>
+                                <td class="fw-semibold">Recibos</td>
+                                <td class="text-muted">Armados y enviados de uno en uno.</td>
+                                <td class="compare-highlight">Recibos en PDF con 3 modelos y envío masivo por correo.</td>
+                            </tr>
+                            <tr>
+                                <td class="fw-semibold">Cierre del mes</td>
+                                <td class="text-muted">Planillas dispersas.</td>
+                                <td class="compare-highlight">Excel consolidado con todas las planillas y desglose por quincena.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Demo CTA -->
+        <section class="cta-bottom text-center">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <h2 class="display-5 fw-bold mb-4">Pasa de los archivos de SistAVEC a recibos y planillas listos</h2>
+                        <p class="lead text-muted mb-5">
+                            Procesa los tres roles con un clic y envía los recibos por correo, todo en un solo lugar.
+                        </p>
+                        <a href="../index.html#contact" class="btn btn-primary btn-lg px-5 py-3 rounded-pill shadow-lg">
+                            <i class="bi bi-calendar-event me-2"></i>Solicitar Demostración y Cotización
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mandatory Disclaimer -->
+        <div class="bg-light py-3 border-top">
+            <div class="container text-center">
+                <p class="small text-muted mb-0">
+                    <i class="bi bi-info-circle me-2"></i>Los Sistemas SAE requieren contrato anual para mantenimiento,
+                    revisiones, mejoras y asistencia técnica.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Placeholder -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Custom JS -->
+    <script src="assets/js/app.js"></script>
+</body>
+
+</html>

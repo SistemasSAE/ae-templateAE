@@ -40,7 +40,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Caveat:wght@600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Caveat:wght@600;700&family=Sora:wght@600;700;800&display=swap"
         rel="stylesheet">
 
     <!-- Bootstrap 5 CSS -->
@@ -100,13 +100,8 @@
     <div class="main-content-wrapper">
 
         <!-- Hero Section -->
-        <section id="home" class="hero-section">
+        <section id="home" class="hero-section hero-section--light">
             <!-- Background blobs -->
-            <div class="hero-background">
-                <div class="blob blob-1"></div>
-                <div class="blob blob-2"></div>
-                <div class="blob blob-3"></div>
-            </div>
             <!-- Barra verde informativa -->
             <div class="hero-top-bar">
                 <div class="container">
@@ -140,20 +135,31 @@
                             <a href="sae/contacto.html" class="cta-btn-contact me-3 mb-3">
                                 <i class="bi bi-rocket-takeoff me-2"></i>Agenda una Demostración
                             </a>
-                            <a href="#services" class="btn btn-outline-light btn-lg mb-3 rounded-pill">
+                            <a href="#herramientas" class="btn btn-outline-primary btn-lg mb-3 rounded-pill hero-btn-ghost">
                                 <i class="bi bi-grid-fill me-2"></i>Ver Soluciones
                             </a>
                         </div>
                     </div>
                     <div class="col-12 col-lg-5 order-2 hero-img-col" data-aos="fade-up" data-aos-delay="150">
-                        <img src="sae/assets/img/multidevices.png" alt="SAE disponible en múltiples dispositivos"
-                            class="img-fluid hero-multidevices">
+                        <div class="hero-stage">
+                            <span class="hero-stage__glow" aria-hidden="true"></span>
+                            <span class="hero-stage__ring hero-stage__ring--1" aria-hidden="true"></span>
+                            <span class="hero-stage__ring hero-stage__ring--2" aria-hidden="true"></span>
+                            <img src="sae/assets/img/multidevices.png" alt="SAE disponible en múltiples dispositivos"
+                                class="img-fluid hero-multidevices">
+                            <a href="sae/sae-evaluacion.html" class="hero-chip hero-chip--blue" style="--x:2%;--y:6%;--d:0s"><i class="bi bi-mortarboard-fill"></i>SAE Evaluación</a>
+                            <a href="sae/sae-pagos.html" class="hero-chip hero-chip--teal" style="--x:62%;--y:0%;--d:.8s"><i class="bi bi-credit-card-fill"></i>SAE Pagos</a>
+                            <a href="sae/sae-nomina.html" class="hero-chip hero-chip--purple" style="--x:-6%;--y:44%;--d:1.6s"><i class="bi bi-person-badge-fill"></i>SAE Nómina</a>
+                            <a href="sae/sae-compras.html" class="hero-chip hero-chip--orange" style="--x:79%;--y:26%;--d:.4s"><i class="bi bi-cart-check-fill"></i>SAE Compras</a>
+                            <a href="sae/sae-web.html" class="hero-chip hero-chip--cyan" style="--x:4%;--y:84%;--d:1.2s"><i class="bi bi-globe2"></i>SAE WEB</a>
+                            <a href="sae/sae-control-accesos.html" class="hero-chip hero-chip--navy" style="--x:56%;--y:88%;--d:2s"><i class="bi bi-fingerprint"></i>Control de Accesos</a>
+                        </div>
                     </div>
                 </div>
             </div>
             <div class="hero-wave">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 80" preserveAspectRatio="none">
-                    <path d="M0,0 C480,80 960,80 1440,0 L1440,80 L0,80 Z" fill="#f4f6f8" />
+                    <path d="M0,80 L1440,8 L1440,80 Z" fill="#f4f6f8" />
                 </svg>
             </div>
             <div class="scroll-indicator">
@@ -162,101 +168,67 @@
         </section>
 
         <!-- Stats & Map Section -->
-        <section id="stats" class="map-section map-section--light py-5">
+        <section id="stats" class="map-section map-section--stage">
             <div class="container position-relative" style="z-index:2;">
-                <div class="text-center mb-3" data-aos="fade-up">
-                    <p class="section-eyebrow"
-                        style="color:#0D47A1; text-transform: uppercase; font-weight: 600; letter-spacing: 1px;">
-                        Presencia Nacional</p>
-                    <h2 class="section-title mb-2">INSTITUCIONES ALIADAS</h2>
-                    <p style="color:var(--text-muted);max-width:600px;margin:0 auto;">
-                        Consulta nuestras referencias, no una… <strong style="color:var(--dark-color);">¡las que
-                            necesites!</strong>
-                    </p>
-                </div>
+                <div class="stage-grid">
+                    <div class="stage-copy">
+                        <div data-aos="fade-up">
+                            <p class="section-eyebrow">Presencia Nacional</p>
+                            <h2 class="section-title mb-3">INSTITUCIONES ALIADAS</h2>
+                            <p class="stage-lead">
+                                Consulta nuestras referencias, no una… <strong>¡las que necesites!</strong>
+                            </p>
+                        </div>
 
-                <!-- Stats Cards below map -->
-                <div class="row g-4 mt-0 justify-content-center">
-                    <div class="col-md-4 col-sm-6">
-                        <div class="stat-card">
-                            <div class="stat-icon stat-icon--blue"><i class="bi bi-buildings"></i></div>
-                            <div class="stat-info">
+                        <div class="stage-stats" data-aos="fade-up" data-aos-delay="80">
+                            <div class="stage-stat">
                                 <h3 class="stat-number" data-target="900" data-prefix="+">0</h3>
                                 <p class="stat-label">Instituciones aliadas</p>
                             </div>
-                        </div>
-                    </div>
-                    <div class="col-md-4 col-sm-6">
-                        <div class="stat-card">
-                            <div class="stat-icon stat-icon--orange"><i class="bi bi-calendar-check"></i></div>
-                            <div class="stat-info">
+                            <div class="stage-stat">
                                 <h3 class="stat-number" data-target="25" data-suffix="+">0</h3>
                                 <p class="stat-label">Años de experiencia</p>
                             </div>
-                        </div>
-                    </div>
-                    <div class="col-md-4 col-sm-6">
-                        <div class="stat-card">
-                            <div class="stat-icon stat-icon--purple"><i class="bi bi-headset"></i></div>
-                            <div class="stat-info">
+                            <div class="stage-stat">
                                 <h3 class="stat-number" data-custom="24/7">24/7</h3>
                                 <p class="stat-label">Soporte técnico</p>
                             </div>
                         </div>
-                    </div>
-                </div>
 
-                <div class="map-layout mb-3 mt-3" data-aos="fade-up" data-aos-delay="100">
-                    <!-- Left: Info Panel -->
-                    <div class="map-info-panel">
-                        <div class="map-panel-eyebrow">Estado seleccionado</div>
-                        <div class="map-panel-state" id="panelStateName">Lara</div>
-                        <div class="map-panel-region" id="panelStateRegion">Región Centro-Occidental</div>
+                        <div class="map-info-panel" data-aos="fade-up" data-aos-delay="140">
+                            <div class="map-panel-eyebrow">Estado seleccionado</div>
+                            <div class="map-panel-state" id="panelStateName">Lara</div>
+                            <div class="map-panel-region" id="panelStateRegion">Región Centro-Occidental</div>
 
-                        <div class="map-counter-wrap">
-                            <span class="map-counter-plus">+</span>
-                            <span class="map-counter-number" id="panelCounter">0</span>
+                            <div class="map-counter-wrap">
+                                <span class="map-counter-plus">+</span>
+                                <span class="map-counter-number" id="panelCounter">0</span>
+                            </div>
+                            <div class="map-counter-label">Instituciones educativas<br>confían en <strong>Sistemas SAE</strong></div>
+
+                            <hr class="map-panel-divider">
+                            <p class="map-panel-hint">
+                                <i class="bi bi-hand-index-thumb me-2"></i>Selecciona un estado en el
+                                mapa para visualizar la cantidad de instituciones que actualmente disfrutan de nuestros
+                                servicios en esa región.
+                            </p>
                         </div>
-                        <div class="map-counter-label">Instituciones educativas<br>confían en <strong
-                                style="color:var(--dark-color);">Sistemas SAE</strong></div>
-
-                        <hr class="map-panel-divider">
-                        <p class="map-panel-hint">
-                            <i class="bi bi-hand-index-thumb me-2" style="color:#1a73e8;"></i>Selecciona un estado en el
-                            mapa para visualizar la cantidad de instituciones que actualmente disfrutan de nuestros
-                            servicios en esa región.
-                        </p>
-
                     </div>
 
-                    <!-- Right: Map -->
-                    <div class="map-svg-panel" id="mapWrapper">
-                        <div class="state-tooltip" id="stateTooltip"></div>
-                        <div id="venezuelaMapContainer"></div>
+                    <div class="stage-map" data-aos="fade-left" data-aos-delay="100">
+                        <div class="map-svg-panel" id="mapWrapper">
+                            <div class="state-tooltip" id="stateTooltip"></div>
+                            <div id="venezuelaMapContainer"></div>
+                        </div>
+                        <div class="stage-presence">
+                            <h3>Presencia y confianza en todo el país</h3>
+                            <p>
+                                Múltiples instituciones educativas en cada estado de Venezuela gestionan su día a día con
+                                Sistemas SAE. Comprueba nuestra trayectoria y solicita referencias directas en tu región.
+                            </p>
+                        </div>
                     </div>
                 </div>
-
-                <!-- <div class="map-legend mt-3 mb-5" style="margin-top:-2rem;">
-                    <div class="legend-item">
-                        <div class="legend-dot active-dot"></div>
-                        <span>Con presencia SAE</span>
-                    </div>
-                    <div class="legend-item">
-                        <div class="legend-dot inactive-dot"></div>
-                        <span>Próximamente</span>
-                    </div>
-                </div> -->
-
-                <div class="text-center mt-4" data-aos="fade-up" data-aos-delay="150"
-                    style="max-width:700px;margin-left:auto;margin-right:auto;">
-                    <h3 class="mb-2" style="font-weight:700;color:var(--dark-color);">Presencia y confianza en todo el
-                        país</h3>
-                    <p style="color:var(--text-muted);">
-                        Múltiples instituciones educativas en cada estado de Venezuela gestionan su día a día con
-                        Sistemas SAE. Comprueba nuestra trayectoria y solicita referencias directas en tu región.
-                    </p>
-                </div>
-
             </div>
         </section>
 
@@ -272,12 +244,23 @@
                         institución educativa.</p>
                 </div>
 
-                <div class="row g-4">
-                    <!-- Columna 1: Administrativo y Financiero -->
+                <div class="pilar-map" aria-hidden="true">
+                    <div class="pilar-hub"><img src="sae/assets/img/logo-sae-blanco.png" alt="" width="64" height="64"></div>
+                    <svg class="pilar-lines" viewBox="0 0 1000 110" preserveAspectRatio="none" focusable="false">
+                        <path id="plG" class="pl pl--green" d="M500 0 C500 60 166 50 166 110" />
+                        <path id="plB" class="pl pl--blue" d="M500 0 L500 110" />
+                        <path id="plO" class="pl pl--orange" d="M500 0 C500 60 834 50 834 110" />
+                    </svg>
+                </div>
+
+                <div class="row g-4 pilar-cols">
                     <div class="col-lg-4">
-                        <div class="pilar-card pilar-card--green" data-aos="fade-up">
-                            <div class="pilar-card__icon"><i class="bi bi-cash-coin"></i></div>
-                            <h3 class="pilar-card__title">Procesos Administrativos y Financieros</h3>
+                        <div class="pilar-col pilar-col--green" style="--i:0" data-aos="fade-up" data-aos-delay="0">
+                            <div class="pilar-node">
+                                <span class="pilar-node__dot"><i class="bi bi-cash-coin"></i></span>
+                                <h3 class="pilar-node__title">Procesos Administrativos y Financieros</h3>
+                            </div>
+                            <div class="pilar-col__body">
                             <p class="pilar-card__lead"><strong>SAE Control de Pagos, Facturación y Cobranza</strong>,
                                 diseñado específicamente para las necesidades de centros educativos.</p>
                             <ul class="pilar-card__list">
@@ -292,14 +275,17 @@
                             </ul>
                             <p class="pilar-card__footer">Para Directores/Administradores: indicadores de interés
                                 (matrícula, ventas, cuentas por cobrar...).</p>
+                            </div>
                         </div>
                     </div>
 
-                    <!-- Columna 2: Académico -->
                     <div class="col-lg-4">
-                        <div class="pilar-card pilar-card--blue" data-aos="fade-up" data-aos-delay="100">
-                            <div class="pilar-card__icon"><i class="bi bi-mortarboard-fill"></i></div>
-                            <h3 class="pilar-card__title">Procesos Académicos</h3>
+                        <div class="pilar-col pilar-col--blue" style="--i:1" data-aos="fade-up" data-aos-delay="100">
+                            <div class="pilar-node">
+                                <span class="pilar-node__dot"><i class="bi bi-mortarboard-fill"></i></span>
+                                <h3 class="pilar-node__title">Procesos Académicos</h3>
+                            </div>
+                            <div class="pilar-col__body">
                             <p class="pilar-card__lead"><strong>SAE Evaluación y Control de Estudios</strong>, la
                                 verdadera columna vertebral de su institución. Adaptados al 100% a las exigencias del
                                 MPPE y Zonas Educativas, con conversión automática entre planes vigentes y derogados.
@@ -315,14 +301,17 @@
                                     interés (ficha de inscripción, constancias, nóminas, boletines de calificaciones,
                                     reportes OPSU, exportación de datos a Excel y mucho más).</li>
                             </ul>
+                            </div>
                         </div>
                     </div>
 
-                    <!-- Columna 3: Comunicacional y Comunidad -->
                     <div class="col-lg-4">
-                        <div class="pilar-card pilar-card--orange" data-aos="fade-up" data-aos-delay="200">
-                            <div class="pilar-card__icon"><i class="bi bi-chat-dots-fill"></i></div>
-                            <h3 class="pilar-card__title">Procesos Comunicacionales y Comunidad</h3>
+                        <div class="pilar-col pilar-col--orange" style="--i:2" data-aos="fade-up" data-aos-delay="200">
+                            <div class="pilar-node">
+                                <span class="pilar-node__dot"><i class="bi bi-chat-dots-fill"></i></span>
+                                <h3 class="pilar-node__title">Procesos Comunicacionales y Comunidad</h3>
+                            </div>
+                            <div class="pilar-col__body">
                             <ul class="pilar-card__list">
                                 <li><i class="bi bi-check-circle-fill"></i>Portal web institucional, cartelera
                                     informativa, publicaciones (lista de útiles, horarios...), calendario y eventos,
@@ -337,6 +326,7 @@
                                 toda su comunidad conectada y segura.</p>
                             <p class="pilar-card__footer">Entorno seguro para mantener a toda la comunidad escolar
                                 informada al instante.</p>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -346,188 +336,131 @@
         <!-- Herramientas Especializadas Section -->
         <section id="herramientas" class="tools-section py-5">
             <div class="container">
-                <div class="text-center mb-5" data-aos="fade-up">
+                <div class="text-center mb-4" data-aos="fade-up">
                     <h2 class="section-title mb-2">¿Buscas una herramienta específica?</h2>
                     <p class="section-subtitle mx-auto">Sistemas SAE se adapta a tus requerimientos, es la solución
                         perfecta para no dejar nada por fuera.</p>
+                    <a href="sae/soluciones.html" class="btn btn-primary rounded-pill px-4 mt-3">Ver todas las herramientas <i class="bi bi-arrow-right ms-2"></i></a>
                 </div>
 
-                <div class="row g-3 g-lg-4">
-                    <div class="col-lg-3 col-md-6">
-                        <div class="svc-card svc-card--blue-dark" data-aos="fade-up">
-                            <div class="svc-card__icon-wrap">
-                                <i class="bi bi-arrow-repeat svc-card__icon"></i>
+                <div class="cf" id="cf" role="region" aria-roledescription="carrusel" aria-label="Herramientas de Sistemas SAE" data-aos="fade-up" data-aos-delay="80">
+                    <div class="cf-stage" id="cfStage">
+                        <article class="cf-card cf-card--blue" data-i="0">
+                            <span class="cf-card__icon"><i class="bi bi-arrow-repeat"></i></span>
+                            <h3 class="cf-card__title">Migración sin complicaciones</h3>
+                            <p class="cf-card__desc">Migramos sus datos personales y notas históricas (certificación de calificaciones) desde cualquier sistema actual, garantizando la integridad de su información.</p>
+                            <div class="cf-card__foot"></div>
+                        </article>
+                        <article class="cf-card cf-card--teal" data-i="1">
+                            <span class="cf-card__icon"><i class="bi bi-door-open-fill"></i></span>
+                            <h3 class="cf-card__title">Admisión e Inscripciones</h3>
+                            <p class="cf-card__desc">Solicitud de cupos en línea, proceso de inscripción digital y actualización de datos para estudiantes nuevos y regulares.</p>
+                            <div class="cf-card__foot"></div>
+                        </article>
+                        <article class="cf-card cf-card--cyan" data-i="2">
+                            <span class="cf-card__icon"><i class="bi bi-phone-fill"></i></span>
+                            <h3 class="cf-card__title">SAE Comunica: Apps Móviles</h3>
+                            <p class="cf-card__desc">Aplicaciones dedicadas para Representantes, Estudiantes, Profesores y Administradores/Directores. Incluye control de asistencias e incidencias: registro de faltas, retardos y notificaciones en tiempo real al representante, con reportes de interés para MPPE | CDCE.</p>
+                            <div class="cf-card__foot"></div>
+                        </article>
+                        <article class="cf-card cf-card--purple" data-i="3">
+                            <span class="cf-card__icon"><i class="bi bi-calendar3"></i></span>
+                            <h3 class="cf-card__title">Horarios</h3>
+                            <p class="cf-card__desc">Generador inteligente y automatizado de horarios escolares por docente, aula y sección, evitando cruces.</p>
+                            <div class="cf-card__foot"></div>
+                        </article>
+                        <article class="cf-card cf-card--teal" data-i="4">
+                            <span class="cf-card__icon"><i class="bi bi-bank"></i></span>
+                            <h3 class="cf-card__title">Registro de Pagos y Conciliación Bancaria</h3>
+                            <p class="cf-card__desc">Centraliza la información de pagos, reduce comisiones bancarias y automatiza la verificación de transferencias.</p>
+                            <div class="cf-card__foot">
+                                <a href="sae/sae-pagos.html" class="cf-card__link">Conocer más <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                                <img src="sae/assets/img/saepagos-laptop.png" alt="" loading="lazy">
                             </div>
-                            <div class="svc-card__body">
-                                <h3 class="svc-card__title">Migración sin complicaciones</h3>
-                                <p class="svc-card__desc">Migramos sus datos personales y notas históricas
-                                    (certificación de calificaciones) desde cualquier sistema actual, garantizando la
-                                    integridad de su información.</p>
+                        </article>
+                        <article class="cf-card cf-card--orange" data-i="5">
+                            <span class="cf-card__icon"><i class="bi bi-send-fill"></i></span>
+                            <h3 class="cf-card__title">Mensajería Automatizada</h3>
+                            <p class="cf-card__desc">Envío de notificaciones automáticas, correos, SMS y WhatsApp a representantes.</p>
+                            <div class="cf-card__foot"></div>
+                        </article>
+                        <article class="cf-card cf-card--navy" data-i="6">
+                            <span class="cf-card__icon"><i class="bi bi-laptop-fill"></i></span>
+                            <h3 class="cf-card__title">Aulas Virtuales y Recursos</h3>
+                            <p class="cf-card__desc">Entrega de tareas, exámenes en línea con calificación automática y repositorio de material educativo multimedia.</p>
+                            <div class="cf-card__foot"></div>
+                        </article>
+                        <article class="cf-card cf-card--blue" data-i="7">
+                            <span class="cf-card__icon"><i class="bi bi-bar-chart-fill"></i></span>
+                            <h3 class="cf-card__title">Encuestas y Asambleas Virtuales</h3>
+                            <p class="cf-card__desc">Consultas en línea, votaciones de comités, validación de la Estructura de Costos y sondeos a la comunidad.</p>
+                            <div class="cf-card__foot"></div>
+                        </article>
+                        <article class="cf-card cf-card--orange" data-i="8">
+                            <span class="cf-card__icon"><i class="bi bi-building-gear"></i></span>
+                            <h3 class="cf-card__title">Control de Egresos y Compras</h3>
+                            <p class="cf-card__desc">Control de gastos, proyectos de inversión, compras, retenciones de ISLR e IVA y exigencias SENIAT (agentes de retención), gestionando el presupuesto institucional con precisión. Incluye escaneo de documentos con Inteligencia Artificial.</p>
+                            <span class="tool-card__badge">Próximamente: SAE Contabilidad</span>
+                            <div class="cf-card__foot">
+                                <a href="sae/sae-compras.html" class="cf-card__link">Conocer más <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                                <img src="sae/assets/img/saecompras-laptop.png" alt="" loading="lazy">
                             </div>
-                        </div>
+                        </article>
+                        <article class="cf-card cf-card--purple" data-i="9">
+                            <span class="cf-card__icon"><i class="bi bi-wallet2"></i></span>
+                            <h3 class="cf-card__title">Nómina y Recibos de Pago</h3>
+                            <p class="cf-card__desc">Gestión de sueldos para personal docente y administrativo, bonificaciones adicionales, nómina AVEC, reportes FAOV, IVSS, pensiones y archivo para bancos.</p>
+                            <div class="cf-card__foot">
+                                <a href="sae/sae-nomina.html" class="cf-card__link">Conocer más <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                                <img src="sae/assets/img/saenomina-laptop.png" alt="" loading="lazy">
+                            </div>
+                        </article>
+                        <article class="cf-card cf-card--navy" data-i="10">
+                            <span class="cf-card__icon"><i class="bi bi-fingerprint"></i></span>
+                            <h3 class="cf-card__title">Control de Accesos y Biométrico</h3>
+                            <p class="cf-card__desc">Registro automatizado de entradas y salidas para el personal.</p>
+                            <div class="cf-card__foot">
+                                <a href="sae/sae-control-accesos.html" class="cf-card__link">Conocer más <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                                <img src="sae/assets/img/saeaccesos-laptop.png" alt="" loading="lazy">
+                            </div>
+                        </article>
+                        <article class="cf-card cf-card--blue" data-i="11">
+                            <span class="cf-card__icon"><i class="bi bi-qr-code"></i></span>
+                            <h3 class="cf-card__title">Carnetización Digital y Acceso QR</h3>
+                            <p class="cf-card__desc">Generación automática de carnet digital con código QR para control de acceso (entradas y salidas) de estudiantes y personal, con notificaciones en tiempo real.</p>
+                            <div class="cf-card__foot">
+                                <a href="sae/sae-carnetizacion.html" class="cf-card__link">Conocer más <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                                <img src="sae/assets/img/carnetsae-hero.png" alt="" loading="lazy">
+                            </div>
+                        </article>
+                        <article class="cf-card cf-card--cyan" data-i="12">
+                            <span class="cf-card__icon"><i class="bi bi-calendar-event-fill"></i></span>
+                            <h3 class="cf-card__title">Administración de Eventos</h3>
+                            <p class="cf-card__desc">Planifica, organiza y da seguimiento a los eventos institucionales de principio a fin.</p>
+                            <div class="cf-card__foot">
+                                <a href="sae/sae-eventos.html" class="cf-card__link">Conocer más <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                                <img src="sae/assets/img/saeeventos-laptop.png" alt="" loading="lazy">
+                            </div>
+                        </article>
                     </div>
-
-                    <div class="col-lg-3 col-md-6">
-                        <div class="svc-card svc-card--green-light" data-aos="fade-up" data-aos-delay="50">
-                            <div class="svc-card__icon-wrap">
-                                <i class="bi bi-door-open-fill svc-card__icon"></i>
-                            </div>
-                            <div class="svc-card__body">
-                                <h3 class="svc-card__title">Admisión e Inscripciones</h3>
-                                <p class="svc-card__desc">Solicitud de cupos en línea, proceso de inscripción digital
-                                    y actualización de datos para estudiantes nuevos y regulares.</p>
-                            </div>
+                    <div class="cf-controls">
+                        <button type="button" class="cf-arrow" id="cfPrev" aria-label="Herramienta anterior"><i class="bi bi-arrow-left"></i></button>
+                        <div class="cf-dots" id="cfDots">
+                        <button type="button" class="cf-dot" aria-label="Migración sin complicaciones" data-i="0"></button>
+                        <button type="button" class="cf-dot" aria-label="Admisión e Inscripciones" data-i="1"></button>
+                        <button type="button" class="cf-dot" aria-label="SAE Comunica: Apps Móviles" data-i="2"></button>
+                        <button type="button" class="cf-dot" aria-label="Horarios" data-i="3"></button>
+                        <button type="button" class="cf-dot" aria-label="Registro de Pagos y Conciliación Bancaria" data-i="4"></button>
+                        <button type="button" class="cf-dot" aria-label="Mensajería Automatizada" data-i="5"></button>
+                        <button type="button" class="cf-dot" aria-label="Aulas Virtuales y Recursos" data-i="6"></button>
+                        <button type="button" class="cf-dot" aria-label="Encuestas y Asambleas Virtuales" data-i="7"></button>
+                        <button type="button" class="cf-dot" aria-label="Control de Egresos y Compras" data-i="8"></button>
+                        <button type="button" class="cf-dot" aria-label="Nómina y Recibos de Pago" data-i="9"></button>
+                        <button type="button" class="cf-dot" aria-label="Control de Accesos y Biométrico" data-i="10"></button>
+                        <button type="button" class="cf-dot" aria-label="Carnetización Digital y Acceso QR" data-i="11"></button>
+                        <button type="button" class="cf-dot" aria-label="Administración de Eventos" data-i="12"></button>
                         </div>
-                    </div>
-
-                    <div class="col-lg-3 col-md-6">
-                        <div class="svc-card svc-card--blue-light" data-aos="fade-up" data-aos-delay="100">
-                            <div class="svc-card__icon-wrap">
-                                <i class="bi bi-phone-fill svc-card__icon"></i>
-                            </div>
-                            <div class="svc-card__body">
-                                <h3 class="svc-card__title">SAE Comunica: Apps Móviles</h3>
-                                <p class="svc-card__desc">Aplicaciones dedicadas para Representantes, Estudiantes,
-                                    Profesores y Administradores/Directores. Incluye control de asistencias e
-                                    incidencias: registro de faltas, retardos y notificaciones en tiempo real al
-                                    representante, con reportes de interés para MPPE | CDCE.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-3 col-md-6">
-                        <div class="svc-card svc-card--purple" data-aos="fade-up" data-aos-delay="150">
-                            <div class="svc-card__icon-wrap">
-                                <i class="bi bi-calendar3 svc-card__icon"></i>
-                            </div>
-                            <div class="svc-card__body">
-                                <h3 class="svc-card__title">Horarios</h3>
-                                <p class="svc-card__desc">Generador inteligente y automatizado de horarios escolares
-                                    por docente, aula y sección, evitando cruces.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-3 col-md-6">
-                        <div class="svc-card svc-card--orange" data-aos="fade-up">
-                            <div class="svc-card__icon-wrap">
-                                <i class="bi bi-bank svc-card__icon"></i>
-                            </div>
-                            <div class="svc-card__body">
-                                <h3 class="svc-card__title">Registro de Pagos y Conciliación Bancaria</h3>
-                                <p class="svc-card__desc">Centraliza la información de pagos, reduce comisiones
-                                    bancarias y automatiza la verificación de transferencias.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-3 col-md-6">
-                        <div class="svc-card svc-card--blue-dark" data-aos="fade-up" data-aos-delay="50">
-                            <div class="svc-card__icon-wrap">
-                                <i class="bi bi-send-fill svc-card__icon"></i>
-                            </div>
-                            <div class="svc-card__body">
-                                <h3 class="svc-card__title">Mensajería Automatizada</h3>
-                                <p class="svc-card__desc">Envío de notificaciones automáticas, correos, SMS y
-                                    WhatsApp a representantes.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-3 col-md-6">
-                        <div class="svc-card svc-card--green-light" data-aos="fade-up" data-aos-delay="100">
-                            <div class="svc-card__icon-wrap">
-                                <i class="bi bi-laptop-fill svc-card__icon"></i>
-                            </div>
-                            <div class="svc-card__body">
-                                <h3 class="svc-card__title">Aulas Virtuales y Recursos</h3>
-                                <p class="svc-card__desc">Entrega de tareas, exámenes en línea con calificación
-                                    automática y repositorio de material educativo multimedia.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-3 col-md-6">
-                        <div class="svc-card svc-card--blue-light" data-aos="fade-up" data-aos-delay="150">
-                            <div class="svc-card__icon-wrap">
-                                <i class="bi bi-bar-chart-fill svc-card__icon"></i>
-                            </div>
-                            <div class="svc-card__body">
-                                <h3 class="svc-card__title">Encuestas y Asambleas Virtuales</h3>
-                                <p class="svc-card__desc">Consultas en línea, votaciones de comités, validación de la
-                                    Estructura de Costos y sondeos a la comunidad.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-3 col-md-6">
-                        <div class="svc-card svc-card--purple" data-aos="fade-up">
-                            <div class="svc-card__icon-wrap">
-                                <i class="bi bi-building-gear svc-card__icon"></i>
-                            </div>
-                            <div class="svc-card__body">
-                                <h3 class="svc-card__title">Control de Egresos y Compras</h3>
-                                <p class="svc-card__desc">Control de gastos, proyectos de inversión, compras,
-                                    retenciones de ISLR e IVA y exigencias SENIAT (agentes de retención), gestionando
-                                    el presupuesto institucional con precisión. Incluye escaneo de documentos con
-                                    Inteligencia Artificial.</p>
-                                <span class="tool-card__badge">Próximamente: SAE Contabilidad</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-3 col-md-6">
-                        <div class="svc-card svc-card--orange" data-aos="fade-up" data-aos-delay="50">
-                            <div class="svc-card__icon-wrap">
-                                <i class="bi bi-wallet2 svc-card__icon"></i>
-                            </div>
-                            <div class="svc-card__body">
-                                <h3 class="svc-card__title">Nómina y Recibos de Pago</h3>
-                                <p class="svc-card__desc">Gestión de sueldos para personal docente y administrativo,
-                                    bonificaciones adicionales, nómina AVEC, reportes FAOV, IVSS, pensiones y archivo
-                                    para bancos.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-3 col-md-6">
-                        <div class="svc-card svc-card--blue-dark" data-aos="fade-up" data-aos-delay="100">
-                            <div class="svc-card__icon-wrap">
-                                <i class="bi bi-fingerprint svc-card__icon"></i>
-                            </div>
-                            <div class="svc-card__body">
-                                <h3 class="svc-card__title">Control de Accesos y Biométrico</h3>
-                                <p class="svc-card__desc">Registro automatizado de entradas y salidas para el
-                                    personal.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-3 col-md-6">
-                        <div class="svc-card svc-card--green-light" data-aos="fade-up" data-aos-delay="150">
-                            <div class="svc-card__icon-wrap">
-                                <i class="bi bi-qr-code svc-card__icon"></i>
-                            </div>
-                            <div class="svc-card__body">
-                                <h3 class="svc-card__title">Carnetización Digital y Acceso QR</h3>
-                                <p class="svc-card__desc">Generación automática de carnet digital con código QR para
-                                    control de acceso (entradas y salidas) de estudiantes y personal, con
-                                    notificaciones en tiempo real.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-3 col-md-6">
-                        <div class="svc-card svc-card--blue-light" data-aos="fade-up">
-                            <div class="svc-card__icon-wrap">
-                                <i class="bi bi-calendar-event-fill svc-card__icon"></i>
-                            </div>
-                            <div class="svc-card__body">
-                                <h3 class="svc-card__title">Administración de Eventos</h3>
-                                <p class="svc-card__desc">Planifica, organiza y da seguimiento a los eventos
-                                    institucionales de principio a fin.</p>
-                            </div>
-                        </div>
+                        <button type="button" class="cf-arrow" id="cfNext" aria-label="Herramienta siguiente"><i class="bi bi-arrow-right"></i></button>
                     </div>
                 </div>
             </div>
@@ -1183,15 +1116,24 @@
         -->
 
     <!-- Testimonials Section -->
-    <section id="testimonials" class="testimonials-section py-5 bg-light">
+    <section id="testimonials" class="testimonials-section">
         <div class="container">
-            <div class="text-center mb-5">
-                <h2 class="section-title">Lo que dicen nuestros aliados</h2>
-                <p class="section-subtitle">Testimonios reales de instituciones que confían en nosotros</p>
-            </div>
-
-            <div class="reviews-carousel-container">
-                <div class="reviews-track" id="reviewsTrack">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-4" data-aos="fade-up">
+                    <p class="section-eyebrow t-eyebrow">Opiniones en Google</p>
+                    <h2 class="section-title t-title">Lo que dicen nuestros aliados</h2>
+                    <p class="t-lead">Testimonios reales de instituciones que confían en nosotros.</p>
+                    <p class="t-meta"><svg class="t-g" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>13 reseñas de instituciones educativas</p>
+                    <div class="reviews-nav">
+                        <button class="reviews-nav-btn" id="reviewsPrev" aria-label="Anterior"><i class="bi bi-chevron-left"></i></button>
+                        <div class="reviews-dots" id="reviewsDots"></div>
+                        <button class="reviews-nav-btn" id="reviewsNext" aria-label="Siguiente"><i class="bi bi-chevron-right"></i></button>
+                    </div>
+                    <a href="https://maps.app.goo.gl/DriSEmSUsjZLFqj28" target="_blank" rel="noopener noreferrer" class="t-link">Ver todas en Google <i class="bi bi-arrow-right"></i></a>
+                </div>
+                <div class="col-lg-8" data-aos="fade-up" data-aos-delay="100">
+                    <div class="reviews-carousel-container">
+                        <div class="reviews-track" id="reviewsTrack">
 
                     <!-- Jose Angel Chirinos Perozo -->
                     <div class="review-card">
@@ -1603,24 +1545,8 @@
                     </div>
 
                 </div>
-
-                <!-- Controles de navegación -->
-                <div class="reviews-nav">
-                    <button class="reviews-nav-btn" id="reviewsPrev" aria-label="Anterior">
-                        <i class="bi bi-chevron-left"></i>
-                    </button>
-                    <div class="reviews-dots" id="reviewsDots"></div>
-                    <button class="reviews-nav-btn" id="reviewsNext" aria-label="Siguiente">
-                        <i class="bi bi-chevron-right"></i>
-                    </button>
+                    </div>
                 </div>
-            </div>
-
-            <div class="text-center mt-4">
-                <a href="https://maps.app.goo.gl/DriSEmSUsjZLFqj28" target="_blank" rel="noopener noreferrer"
-                    class="btn btn-outline-primary btn-lg rounded-pill px-4">
-                    <i class="bi bi-google me-2"></i>Ver nuestras reseñas en Google
-                </a>
             </div>
         </div>
     </section>
@@ -1673,6 +1599,7 @@
 
     <!-- Custom JS -->
     <script src="sae/assets/js/app.js"></script>
+    <script src="sae/assets/js/tools-cover.js"></script>
 
     <!-- Map Logic -->
     <script>
@@ -1759,6 +1686,7 @@
                 var parser = new DOMParser();
                 var doc = parser.parseFromString(svgText, 'image/svg+xml');
                 mapSvgEl = doc.querySelector('svg');
+                mapSvgEl.querySelectorAll('style').forEach(function (s) { s.remove(); });
                 var container = document.getElementById('venezuelaMapContainer');
                 if (!container || !mapSvgEl) return;
                 container.appendChild(mapSvgEl);
